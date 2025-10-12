@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.DS_Store
+data/
+outputs/clean/news_events_clean.csv
+outputs/news_dq.sqlite
+*.zip

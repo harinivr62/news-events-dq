@@ -1,0 +1,11 @@
+{
+  "run_id": 4,
+  "records_before": 620785,
+  "records_after": 611663,
+  "fix_stats": {
+    "dropped_exact_duplicates": 7875,
+    "dropped_pk_or_key_dups": 0,
+    "removed_short_title": 1095,
+    "removed_invalid_url": 152
+  }
+}

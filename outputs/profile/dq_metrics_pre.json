@@ -1,0 +1,44 @@
+[
+  {
+    "metric_name": "completeness_event_id",
+    "dimension": "completeness",
+    "metric_value": 1.0,
+    "metric_details": "{\"non_null_rate\": 1.0}"
+  },
+  {
+    "metric_name": "completeness_title",
+    "dimension": "completeness",
+    "metric_value": 0.9999645609993798,
+    "metric_details": "{\"non_null_rate\": 0.9999645609993798}"
+  },
+  {
+    "metric_name": "completeness_url",
+    "dimension": "completeness",
+    "metric_value": 1.0,
+    "metric_details": "{\"non_null_rate\": 1.0}"
+  },
+  {
+    "metric_name": "dup_rate",
+    "dimension": "uniqueness",
+    "metric_value": 0.012685551358360803,
+    "metric_details": "{\"explanation\": \"1 - (distinct_records / total_records)\"}"
+  },
+  {
+    "metric_name": "url_valid_rate",
+    "dimension": "validity",
+    "metric_value": 0.9997325966316841,
+    "metric_details": "{\"url_col\": \"url\"}"
+  },
+  {
+    "metric_name": "publish_before_ingest_rate",
+    "dimension": "consistency",
+    "metric_value": 0.7692470017800044,
+    "metric_details": "{\"publish_col\": \"published_at\", \"ingest_col\": \"found_at\"}"
+  },
+  {
+    "metric_name": "timeliness_lag_p95_hours",
+    "dimension": "timeliness",
+    "metric_value": 32.0,
+    "metric_details": "{\"publish_col\": \"published_at\", \"ingest_col\": \"found_at\"}"
+  }
+]

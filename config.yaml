@@ -1,0 +1,25 @@
+primary_key_hints: ["event_id","id","uuid","eventId"]
+timestamp_hints: ["published_at","found_at","event_time","created_at","updated_at","ingested_at","crawled_at"]
+title_hints: ["title","headline","story_title"]
+text_hints: ["summary","description","content","body"]
+url_hints: ["url","link","source_url","article_url"]
+source_hints: ["source","source_name","publisher","domain","source_domain","company_domain"]
+
+validity:
+  url_regex: '^(https?://)[^\s/$.?#].[^\s]*$'
+  allowed_schemes: ["http","https"]
+  min_title_len: 5
+
+thresholds:
+  completeness_min: 0.95
+  uniqueness_max_dup_rate: 0.01
+  timeliness_max_lag_hours: 48
+  validity_min_pass_rate: 0.98
+
+monitoring:
+  run_frequency: "daily"
+  alert_on:
+    - "completeness_below_threshold"
+    - "timeliness_lag_exceeds_threshold"
+    - "dup_rate_above_threshold"
+    - "validity_below_threshold"

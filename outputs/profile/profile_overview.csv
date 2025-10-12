@@ -1,0 +1,20 @@
+column,dtype,count,non_null,nulls,null_pct,unique,examples,min_len,max_len,avg_len,min,max,mean,std
+event_id,object,620785,620785,0,0.0,612910,"['0020f127-3470-4cce-8989-1c79f45da217', '009be1ff-6cfb-4e9f-a415-69baf71f47f3', '01444124-7375-4f03-8879-eb8200b31504']",36.0,36.0,36.0,,,,
+article_id,object,620785,620785,0,0.0,577277,"['d172abc1-3755-4cef-946e-7de944806e7d', '58c0d5fd-068d-4bab-8ac4-47e19bbdf091', 'ef330a38-8624-41c1-8b75-d1b96e7dbd45']",36.0,36.0,36.0,,,,
+company_id,object,620785,606017,14768,0.023789234598129788,93622,"['000bd323-1bf8-5c7a-9941-e6c155c29d10', '000ff896-4292-5b15-9c81-8bf4d76c10d7', '000d8a9c-882c-57f2-8b4c-2afc786d0fa1']",36.0,36.0,36.0,,,,
+category,object,620785,620785,0,0.0,29,"['recognized_as', 'receives_award', 'receives_award']",5.0,27.0,10.910511690843045,,,,
+summary,object,620785,620785,0,0.0,603796,"['Unipart Manufacturing Group recognized as Transport and Storage sector winner.', ""OOS International received award two safety awards on Jan 1st '18."", ""NWN Corporation received award Global Winner for 2022 Microsoft Meetings, Calling & Devices for Microsoft Teams Partner of the Year Award on Jun 28th '22.""]",13.0,461.0,65.49033079085352,,,,
+found_at,object,620785,620785,0,0.0,384036,"['2022-07-10T20:00:00Z', '2019-12-19T10:45:17Z', '2022-07-12T20:00:00Z']",20.0,20.0,20.0,,,,
+effective_date,object,620785,246590,374195,0.6027771289576906,5562,"['2018-01-01', '2022-06-28', '2018-01-01']",10.0,10.0,10.0,,,,
+location,object,620785,170460,450325,0.7254121797401677,13642,"['United Kingdom', 'Hungary', 'Sydney, Australia']",2.0,89.0,19.266742930892878,,,,
+confidence,float64,620785,620777,8,1.2886909316430004e-05,10001,"['0.8759', '0.9497', '0.6887']",,,,0.0,1.0,0.6033846171813712,0.2709548255235166
+human_approved,bool,620785,620785,0,0.0,2,"['False', 'False', 'False']",,,,0.0,1.0,0.022444163438227405,0.14812299944905769
+planning,bool,620785,620785,0,0.0,2,"['False', 'False', 'False']",,,,0.0,1.0,0.0009343009254411753,0.030552054058964592
+title,object,620785,620763,22,3.543900062018251e-05,567629,"['Unipart ranked the safest organisation in the world', 'OOS International Award for completing another year without a Lost Time Incident', 'Skyrocketing Employee Engagement with Microsoft Teams in a Hybrid World | NWN Carousel']",1.0,6409.0,72.1816184276447,,,,
+url,object,620785,620785,0,0.0,577277,"['https://www.unipart.com/unipart-ranked-the-safest-organisation-in-the-world/', 'https://www.oosinternational.com/oos-news/award-for-completing-another-year-without-a-lost-time-incident', 'https://nwncarousel.com/blog/skyrocketing-employee-engagement-with-microsoft-teams-in-a-hybrid-world']",18.0,1021.0,102.85447457654422,,,,
+published_at,object,620785,620785,0,0.0,398079,"['2022-07-10T20:00:00Z', '2019-12-19T10:45:17Z', '2022-07-12T22:00:00Z']",20.0,20.0,20.0,,,,
+author,object,620785,87377,533408,0.859247565582287,40121,"['admin', 'Vanessa', 'Gianluca Spataro']",1.0,670.0,13.930748366274878,,,,
+source_domain,object,620785,620785,0,0.0,119753,"['www.unipart.com', 'www.oosinternational.com', 'nwncarousel.com']",5.0,57.0,18.048185764797797,,,,
+company_name,object,620785,605909,14876,0.023963207873901594,91492,"['Unipart Manufacturing Group', 'OOS International', 'NWN Corporation']",2.0,199.0,15.6745501387172,,,,
+company_domain,object,620785,606017,14768,0.023789234598129788,93622,"['unipart.com', 'oosinternational.com', 'nwncarousel.com']",4.0,46.0,12.811600994691569,,,,
+company_ticker,object,620785,135595,485190,0.7815749414048342,3491,"['ASX:VRL', 'LON:INCH', 'ASX:CNI']",2.0,17.0,8.995110439175486,,,,

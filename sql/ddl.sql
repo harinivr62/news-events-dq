@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS dq_runs (run_id INTEGER PRIMARY KEY AUTOINCREMENT, run_ts TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS dq_metrics (run_id INTEGER NOT NULL, metric_name TEXT NOT NULL, dimension TEXT NOT NULL, metric_value REAL, metric_details TEXT, FOREIGN KEY (run_id) REFERENCES dq_runs(run_id));
+CREATE TABLE IF NOT EXISTS dq_issues (run_id INTEGER NOT NULL, issue_type TEXT NOT NULL, sample_count INTEGER, sample_examples_json TEXT, FOREIGN KEY (run_id) REFERENCES dq_runs(run_id));

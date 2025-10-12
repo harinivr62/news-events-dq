@@ -1,0 +1,38 @@
+{
+  "columns": [
+    "event_id",
+    "article_id",
+    "company_id",
+    "category",
+    "summary",
+    "found_at",
+    "effective_date",
+    "location",
+    "confidence",
+    "human_approved",
+    "planning",
+    "title",
+    "url",
+    "published_at",
+    "author",
+    "source_domain",
+    "company_name",
+    "company_domain",
+    "company_ticker"
+  ],
+  "roles": {
+    "primary_key": "event_id",
+    "timestamp_cols": [
+      "found_at",
+      "published_at"
+    ],
+    "title_col": "title",
+    "text_cols": [
+      "summary"
+    ],
+    "url_col": "url",
+    "source_col": "source_domain"
+  },
+  "n_rows": 620785,
+  "source_file": "data/news_events_flat.csv"
+}
