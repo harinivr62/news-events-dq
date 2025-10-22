@@ -5,3 +5,8 @@ data/
 outputs/clean/news_events_clean.csv
 outputs/news_dq.sqlite
 *.zip
+outputs/news_events_clean_v2.csv
+outputs/*.sqlite
+outputs/*.db
+outputs/*.parquet
+outputs/*.zip
